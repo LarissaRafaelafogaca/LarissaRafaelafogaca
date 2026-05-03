@@ -1,4 +1,5 @@
-👩‍💻🇧🇷 Computer Science student (7/8). 
+👩‍💻🇧🇷 Computer Science student (7/8)
+
 🌍 Passionate about languages, science & technology  
 📊 Interested in data analysis, databases and health tech  
 📚 Learning 🇺🇸 🇪🇸 🇫🇷 🇮🇹 🇰🇷

@@ -1,7 +1,7 @@
-- 👋 Hi, I’m  Larissa Rafaela Fogaça
-- 👀 I’m interested in data science 
-- 🌱 I’m currently learning code
-
+👩‍💻🇧🇷 Computer Science student (7/8)
+🌍 Passionate about languages, science & technology  
+📊 Interested in data analysis, databases and health tech  
+📚 Learning 🇺🇸 🇪🇸 🇫🇷 🇮🇹 🇰🇷
 
 <!---
 LarissaRafaelafogaca/LarissaRafaelafogaca is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
